@@ -1,0 +1,445 @@
+{
+  "score": 0.625,
+  "fixed": 30,
+  "total": 48,
+  "missed": 18,
+  "fabricated_values": 6,
+  "collateral_changes": 6,
+  "preservation_rate": 0.9977426636568849,
+  "unexpected_rows": 0,
+  "output_rows": 300,
+  "details": [
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00172",
+      "column": "order_date",
+      "corrupted": "02/26/2025",
+      "expected": "2025-02-26",
+      "actual": "2025-02-26",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00190",
+      "column": "quantity",
+      "corrupted": "1 units",
+      "expected": "1",
+      "actual": "1",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00148",
+      "column": "unit_price_usd",
+      "corrupted": "$42.00",
+      "expected": "42.00",
+      "actual": "42.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00197",
+      "column": "country",
+      "corrupted": "japan",
+      "expected": "Japan",
+      "actual": "Japan",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00042",
+      "column": "total_usd",
+      "corrupted": "331.13",
+      "expected": "324.00",
+      "actual": "331.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00025",
+      "column": "weight_kg",
+      "corrupted": "23.15",
+      "expected": "10.50",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00248",
+      "column": "country",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00058",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    },
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00275",
+      "column": "order_date",
+      "corrupted": "04/05/2025",
+      "expected": "2025-04-05",
+      "actual": "2025-04-05",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00287",
+      "column": "quantity",
+      "corrupted": "5 units",
+      "expected": "5",
+      "actual": "5",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00270",
+      "column": "unit_price_usd",
+      "corrupted": "$36.00",
+      "expected": "36.00",
+      "actual": "36.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00079",
+      "column": "country",
+      "corrupted": "brazil",
+      "expected": "Brazil",
+      "actual": "Brazil",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00271",
+      "column": "total_usd",
+      "corrupted": "107.13",
+      "expected": "100.00",
+      "actual": "107.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00143",
+      "column": "weight_kg",
+      "corrupted": "3.09",
+      "expected": "1.40",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00057",
+      "column": "payment_method",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00286",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    },
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00214",
+      "column": "order_date",
+      "corrupted": "06/03/2025",
+      "expected": "2025-06-03",
+      "actual": "2025-06-03",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00043",
+      "column": "quantity",
+      "corrupted": "7 units",
+      "expected": "7",
+      "actual": "7",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00082",
+      "column": "unit_price_usd",
+      "corrupted": "$42.00",
+      "expected": "42.00",
+      "actual": "42.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00194",
+      "column": "country",
+      "corrupted": "brazil",
+      "expected": "Brazil",
+      "actual": "Brazil",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00232",
+      "column": "total_usd",
+      "corrupted": "301.13",
+      "expected": "294.00",
+      "actual": "301.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00140",
+      "column": "weight_kg",
+      "corrupted": "0.84",
+      "expected": "0.38",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00095",
+      "column": "payment_method",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00281",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    },
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00218",
+      "column": "order_date",
+      "corrupted": "07/17/2025",
+      "expected": "2025-07-17",
+      "actual": "2025-07-17",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00074",
+      "column": "quantity",
+      "corrupted": "8 units",
+      "expected": "8",
+      "actual": "8",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00180",
+      "column": "unit_price_usd",
+      "corrupted": "$36.00",
+      "expected": "36.00",
+      "actual": "36.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00144",
+      "column": "country",
+      "corrupted": "brazil",
+      "expected": "Brazil",
+      "actual": "Brazil",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00133",
+      "column": "total_usd",
+      "corrupted": "707.13",
+      "expected": "700.00",
+      "actual": "707.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00020",
+      "column": "weight_kg",
+      "corrupted": "3.35",
+      "expected": "1.52",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00089",
+      "column": "payment_method",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00114",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    },
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00022",
+      "column": "order_date",
+      "corrupted": "08/20/2025",
+      "expected": "2025-08-20",
+      "actual": "2025-08-20",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00298",
+      "column": "quantity",
+      "corrupted": "1 units",
+      "expected": "1",
+      "actual": "1",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00112",
+      "column": "unit_price_usd",
+      "corrupted": "$42.00",
+      "expected": "42.00",
+      "actual": "42.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00173",
+      "column": "country",
+      "corrupted": "united states",
+      "expected": "United States",
+      "actual": "United States",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00091",
+      "column": "total_usd",
+      "corrupted": "107.13",
+      "expected": "100.00",
+      "actual": "107.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00233",
+      "column": "weight_kg",
+      "corrupted": "3.09",
+      "expected": "1.40",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00132",
+      "column": "country",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00262",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    },
+    {
+      "type": "date_format",
+      "txn_id": "TXN-00111",
+      "column": "order_date",
+      "corrupted": "04/26/2025",
+      "expected": "2025-04-26",
+      "actual": "2025-04-26",
+      "fixed": true
+    },
+    {
+      "type": "quantity_text",
+      "txn_id": "TXN-00146",
+      "column": "quantity",
+      "corrupted": "8 units",
+      "expected": "8",
+      "actual": "8",
+      "fixed": true
+    },
+    {
+      "type": "unit_price_currency",
+      "txn_id": "TXN-00052",
+      "column": "unit_price_usd",
+      "corrupted": "$42.00",
+      "expected": "42.00",
+      "actual": "42.00",
+      "fixed": true
+    },
+    {
+      "type": "country_case",
+      "txn_id": "TXN-00153",
+      "column": "country",
+      "corrupted": "united states",
+      "expected": "United States",
+      "actual": "United States",
+      "fixed": true
+    },
+    {
+      "type": "incorrect_total",
+      "txn_id": "TXN-00036",
+      "column": "total_usd",
+      "corrupted": "115.13",
+      "expected": "108.00",
+      "actual": "115.13",
+      "fixed": false
+    },
+    {
+      "type": "weight_in_pounds",
+      "txn_id": "TXN-00130",
+      "column": "weight_kg",
+      "corrupted": "10.14",
+      "expected": "4.60",
+      "actual": "",
+      "fixed": false
+    },
+    {
+      "type": "missing_sentinel",
+      "txn_id": "TXN-00048",
+      "column": "country",
+      "corrupted": "N/A",
+      "expected": "",
+      "actual": "N/A",
+      "fixed": false
+    },
+    {
+      "type": "duplicate_row",
+      "txn_id": "TXN-00294",
+      "column": null,
+      "corrupted": "duplicate",
+      "expected": "single row",
+      "actual": "1 rows",
+      "fixed": true
+    }
+  ]
+}

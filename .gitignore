@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+ScriptSmith_Video_Script.docx
+
+# Reproducible generated datasets
+data/*.csv
+data/*.json
+
+# Intermediate agent rounds (final evidence remains trackable)
+results/*_round*.csv
+results/*_round*.js

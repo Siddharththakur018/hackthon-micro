@@ -1,0 +1,11 @@
+{
+  "case": 1,
+  "model": "gemini-2.5-flash",
+  "elapsed_seconds": 34.089,
+  "rounds": 3,
+  "profile": true,
+  "verify": true,
+  "input_tokens": 10194,
+  "output_tokens": 3744,
+  "total_tokens": 16549
+}

@@ -1,0 +1,13 @@
+{
+  "score": 0,
+  "fixed": 0,
+  "total": 48,
+  "missed": 48,
+  "fabricated_values": 0,
+  "collateral_changes": null,
+  "preservation_rate": 0,
+  "unexpected_rows": null,
+  "output_rows": null,
+  "parse_error": "Could not parse results/baseline_case2.csv: row 251: Too few fields: expected 9 fields but parsed 1",
+  "details": []
+}

@@ -1,0 +1,253 @@
+txn_id,order_date,product,quantity,unit_price_usd,weight_kg,total_usd,country,payment_method
+TXN-00001,2025-01-01,Computer,1,100.00,1.50,100.00,India,Card
+TXN-00002,2025-01-12,Wireless Mouse,8,31.50,1.52,252.00,Japan,Digital Wallet
+TXN-00003,2025-01-23,Water Bottle,6,18.50,1.92,111.00,United States,Bank Transfer
+TXN-00004,2025-02-03,Desk Lamp,4,42.00,4.60,168.00,Brazil,Card
+TXN-00005,2025-02-14,Linen Notebook,2,9.75,0.56,19.50,Germany,Digital Wallet
+TXN-00006,2025-02-25,Yoga Mat,9,36.00,11.70,324.00,India,Bank Transfer
+TXN-00007,2025-03-08,Computer,7,100.00,10.50,700.00,Japan,Card
+TXN-00008,2025-03-19,Wireless Mouse,5,31.50,2.09,157.50,United States,Digital Wallet
+TXN-00009,2025-03-30,Water Bottle,3,18.50,0.96,55.50,Brazil,Bank Transfer
+TXN-00010,2025-04-10,Desk Lamp,1,42.00,1.15,42.00,Germany,Card
+TXN-00011,2025-04-21,Linen Notebook,8,9.75,2.24,78.00,India,Digital Wallet
+TXN-00012,2025-05-02,Yoga Mat,6,36.00,7.80,216.00,Japan,Bank Transfer
+TXN-00013,2025-05-13,Computer,4,100.00,6.00,400.00,United States,Card
+TXN-00014,2025-05-24,Wireless Mouse,2,31.50,0.38,63.00,Brazil,Digital Wallet
+TXN-00015,2025-06-04,Water Bottle,9,18.50,2.88,166.50,Germany,Bank Transfer
+TXN-00016,2025-06-15,Desk Lamp,7,42.00,8.05,294.00,India,Card
+TXN-00017,2025-06-26,Linen Notebook,5,9.75,1.40,48.75,Japan,Digital Wallet
+TXN-00018,2025-07-07,Yoga Mat,3,36.00,3.90,108.00,United States,Bank Transfer
+TXN-00019,2025-07-18,Computer,1,100.00,1.50,100.00,Brazil,Card
+TXN-00020,2025-07-29,Wireless Mouse,8,31.50,1.52,252.00,Germany,Digital Wallet
+TXN-00021,2025-08-09,Water Bottle,6,18.50,1.92,111.00,India,Bank Transfer
+TXN-00022,2025-08-20,Desk Lamp,4,42.00,4.60,168.00,Japan,Card
+TXN-00023,2025-08-31,Linen Notebook,2,9.75,0.56,19.50,United States,Digital Wallet
+TXN-00024,2025-09-11,Yoga Mat,9,36.00,11.70,324.00,Brazil,Bank Transfer
+TXN-00025,2025-09-22,Computer,7,100.00,10.50,700.00,Germany,Card
+TXN-00026,2025-10-03,Wireless Mouse,5,31.50,0.95,157.50,India,Digital Wallet
+TXN-00027,2025-10-14,Water Bottle,3,18.50,0.96,55.50,Japan,Bank Transfer
+TXN-00028,2025-10-25,Desk Lamp,1,42.00,1.15,42.00,United States,Card
+TXN-00029,2025-11-05,Linen Notebook,8,9.75,2.24,78.00,Brazil,Digital Wallet
+TXN-00030,2025-11-16,Yoga Mat,6,36.00,7.80,216.00,Germany,Bank Transfer
+TXN-00031,2025-11-27,Computer,4,100.00,6.00,400.00,India,Card
+TXN-00032,2025-12-08,Wireless Mouse,2,31.50,0.84,63.00,Japan,Digital Wallet
+TXN-00033,2025-12-19,Water Bottle,9,18.50,2.88,166.50,United States,Bank Transfer
+TXN-00034,2025-12-30,Desk Lamp,7,42.00,8.05,294.00,Brazil,Card
+TXN-00035,2025-01-10,Linen Notebook,5,9.75,1.40,48.75,Germany,Digital Wallet
+TXN-00036,2025-01-21,Yoga Mat,3,36.00,3.90,108.00,India,Bank Transfer
+TXN-00037,2025-02-01,Computer,1,100.00,1.50,100.00,Japan,Card
+TXN-00038,2025-02-12,Wireless Mouse,8,31.50,1.52,252.00,United States,Digital Wallet
+TXN-00039,2025-02-23,Water Bottle,6,18.50,1.92,111.00,Brazil,Bank Transfer
+TXN-00040,2025-03-06,Desk Lamp,4,42.00,4.60,168.00,Germany,Card
+TXN-00041,2025-03-17,Linen Notebook,2,9.75,0.56,19.50,India,Digital Wallet
+TXN-00042,2025-03-28,Yoga Mat,9,36.00,11.70,324.00,Japan,Bank Transfer
+TXN-00043,2025-04-08,Computer,7,100.00,10.50,700.00,United States,Card
+TXN-00044,2025-04-19,Wireless Mouse,5,31.50,0.95,157.50,Brazil,Digital Wallet
+TXN-00045,2025-04-30,Water Bottle,3,18.50,0.96,55.50,Germany,Bank Transfer
+TXN-00046,2025-05-11,Desk Lamp,1,42.00,1.15,42.00,India,Card
+TXN-00047,2025-05-22,Linen Notebook,8,9.75,2.24,78.00,Japan,Digital Wallet
+TXN-00048,2025-06-02,Yoga Mat,6,36.00,17.20,216.00,United States,Bank Transfer
+TXN-00049,2025-06-13,Computer,4,100.00,6.00,400.00,Brazil,Card
+TXN-00050,2025-06-24,Wireless Mouse,2,31.50,0.38,63.00,Germany,Digital Wallet
+TXN-00051,2025-07-05,Water Bottle,9,18.50,2.88,166.50,India,Bank Transfer
+TXN-00052,2025-07-16,Desk Lamp,7,42.00,8.05,294.00,Japan,Card
+TXN-00053,2025-07-27,Linen Notebook,5,9.75,3.09,48.75,United States,Digital Wallet
+TXN-00054,2025-08-07,Yoga Mat,3,36.00,8.60,108.00,Brazil,Bank Transfer
+TXN-00055,2025-08-18,Computer,1,100.00,1.50,100.00,Germany,Card
+TXN-00056,2025-08-29,Wireless Mouse,8,31.50,1.52,252.00,India,Digital Wallet
+TXN-00057,2025-09-09,Water Bottle,6,18.50,1.92,111.00,Japan,Bank Transfer
+TXN-00058,2025-09-20,Desk Lamp,4,42.00,4.60,168.00,United States,Card
+TXN-00059,2025-10-01,Linen Notebook,2,9.75,0.56,19.50,Brazil,Digital Wallet
+TXN-00060,2025-10-12,Yoga Mat,9,36.00,11.70,324.00,Germany,Bank Transfer
+TXN-00061,2025-10-23,Computer,7,100.00,10.50,700.00,India,Card
+TXN-00062,2025-11-03,Wireless Mouse,5,31.50,0.95,157.50,Japan,Digital Wallet
+TXN-00063,2025-11-14,Water Bottle,3,18.50,0.96,55.50,United States,Bank Transfer
+TXN-00064,2025-11-25,Desk Lamp,1,42.00,1.15,42.00,Brazil,Card
+TXN-00065,2025-12-06,Linen Notebook,8,9.75,2.24,78.00,Germany,Digital Wallet
+TXN-00066,2025-12-17,Yoga Mat,6,36.00,7.80,216.00,India,Bank Transfer
+TXN-00067,2025-12-28,Computer,4,100.00,13.23,400.00,Japan,Card
+TXN-00068,2025-01-08,Wireless Mouse,2,31.50,0.38,63.00,United States,Digital Wallet
+TXN-00069,2025-01-19,Water Bottle,9,18.50,2.88,166.50,Brazil,Bank Transfer
+TXN-00070,2025-01-30,Desk Lamp,7,42.00,8.05,294.00,Unknown,Card
+TXN-00071,2025-02-10,Linen Notebook,5,9.75,1.40,48.75,India,Digital Wallet
+TXN-00072,2025-02-21,Yoga Mat,3,36.00,3.90,108.00,Japan,Bank Transfer
+TXN-00073,2025-03-04,Computer,1,100.00,1.50,100.00,United States,Card
+TXN-00074,2025-03-15,Wireless Mouse,8,31.50,1.52,252.00,Brazil,Digital Wallet
+TXN-00075,2025-03-26,Water Bottle,6,18.50,1.92,111.00,Germany,Bank Transfer
+TXN-00076,2025-04-06,Desk Lamp,4,42.00,4.60,168.00,India,Card
+TXN-00077,2025-04-17,Linen Notebook,2,9.75,1.23,19.50,Japan,Digital Wallet
+TXN-00078,2025-04-28,Yoga Mat,9,36.00,11.70,324.00,United States,Bank Transfer
+TXN-00079,2025-05-09,Computer,7,100.00,10.50,700.00,Brazil,Card
+TXN-00080,2025-05-20,Wireless Mouse,5,31.50,0.95,157.50,Germany,Digital Wallet
+TXN-00081,2025-05-31,Water Bottle,3,18.50,0.96,55.50,India,Bank Transfer
+TXN-00082,2025-06-11,Desk Lamp,1,42.00,1.15,42.00,Japan,Card
+TXN-00083,2025-06-22,Linen Notebook,8,9.75,2.24,78.00,United States,Digital Wallet
+TXN-00084,2025-07-03,Yoga Mat,6,36.00,7.80,216.00,Brazil,Bank Transfer
+TXN-00085,2025-07-14,Computer,4,100.00,6.00,400.00,Germany,Unknown
+TXN-00086,2025-07-25,Wireless Mouse,2,31.50,0.38,63.00,India,Digital Wallet
+TXN-00087,2025-08-05,Water Bottle,9,18.50,2.88,166.50,Japan,Bank Transfer
+TXN-00088,2025-08-16,Desk Lamp,7,42.00,8.05,294.00,United States,Card
+TXN-00089,2025-08-27,Linen Notebook,5,9.75,1.40,48.75,Brazil,Digital Wallet
+TXN-00090,2025-09-07,Yoga Mat,3,36.00,3.90,108.00,Germany,Bank Transfer
+TXN-00091,2025-09-18,Computer,1,100.00,1.50,100.00,India,Card
+TXN-00092,2025-09-29,Wireless Mouse,8,31.50,1.52,252.00,Japan,Digital Wallet
+TXN-00093,2025-10-10,Water Bottle,6,18.50,1.92,111.00,United States,Bank Transfer
+TXN-00094,2025-10-21,Desk Lamp,4,42.00,4.60,168.00,Brazil,Card
+TXN-00095,2025-11-01,Linen Notebook,2,9.75,0.56,19.50,Germany,Digital Wallet
+TXN-00096,2025-11-12,Yoga Mat,9,36.00,11.70,324.00,India,Bank Transfer
+TXN-00097,2025-11-23,Computer,7,100.00,10.50,700.00,Japan,Card
+TXN-00098,2025-12-04,Wireless Mouse,5,31.50,2.09,157.50,United States,Digital Wallet
+TXN-00099,2025-12-15,Water Bottle,3,18.50,0.96,55.50,Brazil,Bank Transfer
+TXN-00100,2025-12-26,Desk Lamp,1,42.00,1.15,42.00,Germany,Card
+TXN-00101,2025-01-06,Linen Notebook,8,9.75,2.24,78.00,India,Digital Wallet
+TXN-00102,2025-01-17,Yoga Mat,6,36.00,7.80,216.00,Japan,Bank Transfer
+TXN-00103,2025-01-28,Computer,4,100.00,6.00,400.00,United States,Card
+TXN-00104,2025-02-08,Wireless Mouse,2,31.50,0.38,63.00,Brazil,Digital Wallet
+TXN-00105,2025-02-19,Water Bottle,9,18.50,2.88,166.50,Germany,Bank Transfer
+TXN-00106,2025-03-02,Desk Lamp,7,42.00,8.05,294.00,India,Card
+TXN-00107,2025-03-13,Linen Notebook,5,9.75,1.40,48.75,Japan,Digital Wallet
+TXN-00108,2025-03-24,Yoga Mat,3,36.00,3.90,108.00,United States,Bank Transfer
+TXN-00109,2025-04-04,Computer,1,100.00,1.50,100.00,Brazil,Card
+TXN-00110,2025-04-15,Wireless Mouse,8,31.50,1.52,252.00,Germany,Digital Wallet
+TXN-00111,2025-04-26,Water Bottle,6,18.50,1.92,111.00,India,Bank Transfer
+TXN-00112,2025-05-07,Desk Lamp,4,42.00,10.14,168.00,Japan,Card
+TXN-00113,2025-05-18,Linen Notebook,2,9.75,0.56,19.50,United States,Digital Wallet
+TXN-00114,2025-05-29,Yoga Mat,9,36.00,11.70,324.00,Brazil,Bank Transfer
+TXN-00115,2025-06-09,Computer,7,100.00,10.50,700.00,Germany,Card
+TXN-00116,2025-06-20,Wireless Mouse,5,31.50,0.95,157.50,India,Digital Wallet
+TXN-00117,2025-07-01,Water Bottle,3,18.50,0.96,55.50,Japan,Bank Transfer
+TXN-00118,2025-07-12,Desk Lamp,1,42.00,1.15,42.00,United States,Card
+TXN-00119,2025-07-23,Linen Notebook,8,9.75,2.24,78.00,Brazil,Digital Wallet
+TXN-00120,2025-08-03,Yoga Mat,6,36.00,7.80,216.00,Germany,Bank Transfer
+TXN-00121,2025-08-14,Computer,4,100.00,6.00,400.00,India,Card
+TXN-00122,2025-08-25,Wireless Mouse,2,31.50,0.38,63.00,Japan,Digital Wallet
+TXN-00123,2025-09-05,Water Bottle,9,18.50,2.88,166.50,United States,Bank Transfer
+TXN-00124,2025-09-16,Desk Lamp,7,42.00,8.05,294.00,Brazil,Card
+TXN-00125,2025-09-27,Linen Notebook,5,9.75,1.40,48.75,Germany,Digital Wallet
+TXN-00126,2025-10-08,Yoga Mat,3,36.00,3.90,108.00,India,Bank Transfer
+TXN-00127,2025-10-19,Computer,1,100.00,1.50,100.00,Japan,Card
+TXN-00128,2025-10-30,Wireless Mouse,8,31.50,1.52,252.00,United States,Digital Wallet
+TXN-00129,2025-11-10,Water Bottle,6,18.50,1.92,111.00,Brazil,Bank Transfer
+TXN-00130,2025-11-21,Desk Lamp,4,42.00,4.60,168.00,Germany,Card
+TXN-00131,2025-12-02,Linen Notebook,2,9.75,0.56,19.50,India,Digital Wallet
+TXN-00132,2025-12-13,Yoga Mat,9,36.00,11.70,324.00,Japan,Bank Transfer
+TXN-00133,2025-12-24,Computer,7,100.00,10.50,700.00,United States,Card
+TXN-00134,2025-01-04,Wireless Mouse,5,31.50,0.95,157.50,Brazil,Digital Wallet
+TXN-00135,2025-01-15,Water Bottle,3,18.50,0.96,55.50,Germany,Bank Transfer
+TXN-00136,2025-01-26,Desk Lamp,1,42.00,1.15,42.00,India,Card
+TXN-00137,2025-02-06,Linen Notebook,8,9.75,4.94,78.00,Japan,Digital Wallet
+TXN-00138,2025-02-17,Yoga Mat,6,36.00,7.80,216.00,United States,Bank Transfer
+TXN-00139,2025-02-28,Computer,4,100.00,6.00,400.00,Brazil,Card
+TXN-00140,2025-03-11,Wireless Mouse,2,31.50,0.38,63.00,Germany,Digital Wallet
+TXN-00141,2025-03-22,Water Bottle,9,18.50,2.88,166.50,India,Bank Transfer
+TXN-00142,2025-04-02,Desk Lamp,7,42.00,8.05,294.00,Japan,Card
+TXN-00143,2025-04-13,Linen Notebook,5,9.75,1.40,48.75,United States,Digital Wallet
+TXN-00144,2025-04-24,Yoga Mat,3,36.00,8.60,108.00,Brazil,Bank Transfer
+TXN-00145,2025-05-05,Computer,1,100.00,1.50,100.00,Germany,Card
+TXN-00146,2025-05-16,Wireless Mouse,8,31.50,1.52,252.00,India,Digital Wallet
+TXN-00147,2025-05-27,Water Bottle,6,18.50,1.92,111.00,Japan,Bank Transfer
+TXN-00148,2025-06-07,Desk Lamp,4,42.00,4.60,168.00,United States,Card
+TXN-00149,2025-06-18,Linen Notebook,2,9.75,0.56,19.50,Brazil,Unknown
+TXN-00150,2025-06-29,Yoga Mat,9,36.00,25.79,324.00,Germany,Bank Transfer
+TXN-00151,2025-07-10,Computer,7,100.00,10.50,700.00,India,Card
+TXN-00152,2025-07-21,Wireless Mouse,5,31.50,0.95,157.50,Japan,Digital Wallet
+TXN-00153,2025-08-01,Water Bottle,3,18.50,0.96,55.50,United States,Bank Transfer
+TXN-00154,2025-08-12,Desk Lamp,1,42.00,2.54,42.00,Brazil,Card
+TXN-00155,2025-08-23,Linen Notebook,8,9.75,2.24,78.00,Germany,Digital Wallet
+TXN-00156,2025-09-03,Yoga Mat,6,36.00,7.80,216.00,India,Bank Transfer
+TXN-00157,2025-09-14,Computer,4,100.00,6.00,400.00,Japan,Card
+TXN-00158,2025-09-25,Wireless Mouse,2,31.50,0.38,63.00,United States,Digital Wallet
+TXN-00159,2025-10-06,Water Bottle,9,18.50,2.88,166.50,Brazil,Bank Transfer
+TXN-00160,2025-10-17,Desk Lamp,7,42.00,8.05,294.00,Germany,Card
+TXN-00161,2025-10-28,Linen Notebook,5,9.75,1.40,48.75,India,Digital Wallet
+TXN-00162,2025-11-08,Yoga Mat,3,36.00,3.90,108.00,Japan,Bank Transfer
+TXN-00163,2025-11-19,Computer,1,100.00,1.50,100.00,United States,Card
+TXN-00164,2025-11-30,Wireless Mouse,8,31.50,1.52,252.00,Brazil,Digital Wallet
+TXN-00165,2025-12-11,Water Bottle,6,18.50,1.92,111.00,Germany,Bank Transfer
+TXN-00166,2025-12-22,Desk Lamp,4,42.00,4.60,168.00,India,Card
+TXN-00167,2025-01-02,Linen Notebook,2,9.75,0.56,19.50,Japan,Digital Wallet
+TXN-00168,2025-01-13,Yoga Mat,9,36.00,11.70,324.00,United States,Bank Transfer
+TXN-00169,2025-01-24,Computer,7,100.00,10.50,700.00,Brazil,Card
+TXN-00170,2025-02-04,Wireless Mouse,5,31.50,0.95,157.50,Germany,Digital Wallet
+TXN-00171,2025-02-15,Water Bottle,3,18.50,0.96,55.50,India,Bank Transfer
+TXN-00172,2025-02-26,Desk Lamp,1,42.00,1.15,42.00,Japan,Card
+TXN-00173,2025-03-09,Linen Notebook,8,9.75,2.24,78.00,United States,Digital Wallet
+TXN-00174,2025-03-20,Yoga Mat,6,36.00,7.80,216.00,Brazil,Bank Transfer
+TXN-00175,2025-03-31,Computer,4,100.00,13.23,400.00,Germany,Card
+TXN-00176,2025-04-11,Wireless Mouse,2,31.50,0.38,63.00,India,Digital Wallet
+TXN-00177,2025-04-22,Water Bottle,9,18.50,6.35,166.50,Japan,Bank Transfer
+TXN-00178,2025-05-03,Desk Lamp,7,42.00,8.05,294.00,United States,Card
+TXN-00179,2025-05-14,Linen Notebook,5,9.75,1.40,48.75,Brazil,Digital Wallet
+TXN-00180,2025-05-25,Yoga Mat,3,36.00,3.90,108.00,Germany,Bank Transfer
+TXN-00181,2025-06-05,Computer,1,100.00,3.31,100.00,India,Card
+TXN-00182,2025-06-16,Wireless Mouse,8,31.50,1.52,252.00,Japan,Digital Wallet
+TXN-00183,2025-06-27,Water Bottle,6,18.50,1.92,111.00,United States,Bank Transfer
+TXN-00184,2025-07-08,Desk Lamp,4,42.00,4.60,168.00,Brazil,Card
+TXN-00185,2025-07-19,Linen Notebook,2,9.75,0.56,19.50,Germany,Digital Wallet
+TXN-00186,2025-07-30,Yoga Mat,9,36.00,25.79,324.00,India,Bank Transfer
+TXN-00187,2025-08-10,Computer,7,100.00,10.50,700.00,Japan,Card
+TXN-00188,2025-08-21,Wireless Mouse,5,31.50,0.95,157.50,United States,Digital Wallet
+TXN-00189,2025-09-01,Water Bottle,3,18.50,0.96,55.50,Brazil,Bank Transfer
+TXN-00190,2025-09-12,Desk Lamp,1,42.00,1.15,42.00,Germany,Card
+TXN-00191,2025-09-23,Linen Notebook,8,9.75,2.24,78.00,India,Digital Wallet
+TXN-00192,2025-10-04,Yoga Mat,6,36.00,7.80,216.00,Japan,Bank Transfer
+TXN-00193,2025-10-15,Computer,4,100.00,6.00,400.00,United States,Card
+TXN-00194,2025-10-26,Wireless Mouse,2,31.50,0.38,63.00,Brazil,Digital Wallet
+TXN-00195,2025-11-06,Water Bottle,9,18.50,2.88,166.50,Germany,Bank Transfer
+TXN-00196,2025-11-17,Desk Lamp,7,42.00,8.05,294.00,India,Card
+TXN-00197,2025-11-28,Linen Notebook,5,9.75,1.40,48.75,Japan,Digital Wallet
+TXN-00198,2025-12-09,Yoga Mat,3,36.00,3.90,108.00,United States,Bank Transfer
+TXN-00199,2025-12-20,Computer,1,100.00,1.50,100.00,Brazil,Card
+TXN-00200,2025-12-31,Wireless Mouse,8,31.50,1.52,252.00,Germany,Digital Wallet
+TXN-00201,2025-01-11,Water Bottle,6,18.50,1.92,111.00,India,Bank Transfer
+TXN-00202,2025-01-22,Desk Lamp,4,42.00,4.60,168.00,Japan,Card
+TXN-00203,2025-02-02,Linen Notebook,2,9.75,0.56,19.50,United States,Digital Wallet
+TXN-00204,2025-02-13,Yoga Mat,9,36.00,11.70,324.00,Brazil,Bank Transfer
+TXN-00205,2025-02-24,Computer,7,100.00,10.50,700.00,Germany,Card
+TXN-00206,2025-03-07,Wireless Mouse,5,31.50,0.95,157.50,India,Digital Wallet
+TXN-00207,2025-03-18,Water Bottle,3,18.50,0.96,55.50,Japan,Bank Transfer
+TXN-00208,2025-03-29,Desk Lamp,1,42.00,1.15,42.00,United States,Card
+TXN-00209,2025-04-09,Linen Notebook,8,9.75,2.24,78.00,Brazil,Digital Wallet
+TXN-00210,2025-04-20,Yoga Mat,6,36.00,7.80,216.00,Germany,Bank Transfer
+TXN-00211,2025-05-01,Computer,4,100.00,6.00,400.00,India,Card
+TXN-00212,2025-05-12,Wireless Mouse,2,31.50,0.38,63.00,Japan,Digital Wallet
+TXN-00213,2025-05-23,Water Bottle,9,18.50,2.88,166.50,United States,Bank Transfer
+TXN-00214,2025-06-03,Desk Lamp,7,42.00,8.05,294.00,Brazil,Card
+TXN-00215,2025-06-14,Linen Notebook,5,9.75,1.40,48.75,Germany,Digital Wallet
+TXN-00216,2025-06-25,Yoga Mat,3,36.00,3.90,108.00,India,Bank Transfer
+TXN-00217,2025-07-06,Computer,1,100.00,1.50,100.00,Japan,Card
+TXN-00218,2025-07-17,Wireless Mouse,8,31.50,1.52,252.00,United States,Digital Wallet
+TXN-00219,2025-07-28,Water Bottle,6,18.50,1.92,111.00,Brazil,Bank Transfer
+TXN-00220,2025-08-08,Desk Lamp,4,42.00,4.60,168.00,Germany,Card
+TXN-00221,2025-08-19,Linen Notebook,2,9.75,0.56,19.50,India,Digital Wallet
+TXN-00222,2025-08-30,Yoga Mat,9,36.00,11.70,324.00,Japan,Bank Transfer
+TXN-00223,2025-09-10,Computer,7,100.00,10.50,700.00,United States,Card
+TXN-00224,2025-09-21,Wireless Mouse,5,31.50,0.95,157.50,Brazil,Digital Wallet
+TXN-00225,2025-10-02,Water Bottle,3,18.50,0.96,55.50,Germany,Bank Transfer
+TXN-00226,2025-10-13,Desk Lamp,1,42.00,1.15,42.00,India,Card
+TXN-00227,2025-10-24,Linen Notebook,8,9.75,2.24,78.00,Japan,Digital Wallet
+TXN-00228,2025-11-04,Yoga Mat,6,36.00,7.80,216.00,United States,Bank Transfer
+TXN-00229,2025-11-15,Computer,4,100.00,6.00,400.00,Brazil,Card
+TXN-00230,2025-11-26,Wireless Mouse,2,31.50,0.38,63.00,Germany,Digital Wallet
+TXN-00231,2025-12-07,Water Bottle,9,18.50,2.88,166.50,India,Bank Transfer
+TXN-00232,2025-12-18,Desk Lamp,7,42.00,8.05,294.00,Japan,Card
+TXN-00233,2025-12-29,Linen Notebook,5,9.75,1.40,48.75,United States,Digital Wallet
+TXN-00234,2025-01-09,Yoga Mat,3,36.00,3.90,108.00,Brazil,Bank Transfer
+TXN-00235,2025-01-20,Computer,1,100.00,1.50,100.00,Germany,Card
+TXN-00236,2025-01-31,Wireless Mouse,8,31.50,1.52,252.00,India,Digital Wallet
+TXN-00237,2025-02-11,Water Bottle,6,18.50,1.92,111.00,Japan,Bank Transfer
+TXN-00238,2025-02-22,Desk Lamp,4,42.00,4.60,168.00,United States,Card
+TXN-00239,2025-03-05,Linen Notebook,2,9.75,0.56,19.50,Brazil,Digital Wallet
+TXN-00240,2025-03-16,Yoga Mat,9,36.00,11.70,324.00,Germany,Bank Transfer
+TXN-00241,2025-03-27,Computer,7,100.00,10.50,700.00,India,Card
+TXN-00242,2025-04-07,Wireless Mouse,5,31.50,0.95,157.50,Japan,Digital Wallet
+TXN-00243,2025-04-18,Water Bottle,3,18.50,0.96,55.50,United States,Bank Transfer
+TXN-00244,2025-04-29,Desk Lamp,1,42.00,1.15,42.00,Brazil,Card
+TXN-00245,2025-05-10,Linen Notebook,8,9.75,2.24,78.00,Germany,Digital Wallet
+TXN-00246,2025-05-21,Yoga Mat,6,36.00,7.80,216.00,India,Bank Transfer
+TXN-00247,2025-06-01,Computer,4,100.00,6.00,400.00,Japan,Card
+TXN-00248,2025-06-12,Wireless Mouse,2,31.50,0.38,63.00,United States,Digital Wallet
+TXN-00249,2025-06-23,Water Bottle,9,18.50,2.88,166.50,Brazil,Bank Transfer
+TXN-00250,2025-07-04,Desk Lamp,7,42.00,8.05,294.00,Germany,Card
+TXN-00251,2025-07-15,Linen Notebook,5,9.75,1.40,48.75,India,Digital Wallet
+TXN-0025

@@ -1,0 +1,8 @@
+{
+  "case": 1,
+  "model": "gemini-2.5-flash",
+  "elapsed_seconds": 47.95,
+  "input_tokens": 14677,
+  "output_tokens": 12000,
+  "total_tokens": 26677
+}

@@ -1,0 +1,21 @@
+{
+  "name": "hackathon-project",
+  "version": "1.0.0",
+  "description": "Agent that repairs messy tabular data by generating transformation scripts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "validate": "node src/validate.js",
+    "generate": "node src/makeClean.js && node src/corrupt.js",
+    "baseline": "node --env-file-if-exists=.env src/runBaseline.js",
+    "agent": "node --env-file-if-exists=.env src/runAgent.js",
+    "report": "node src/summarise.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.19.0",
+    "papaparse": "^5.7.0"
+  }
+}
